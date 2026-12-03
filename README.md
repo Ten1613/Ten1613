@@ -1,6 +1,11 @@
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Hey%2C%20I%27m%20Lan%20%F0%9F%91%8B;I%20set%20up%20Minecraft%20servers;I%20design%20websites" alt="Hey, I&#39;m Lan. I set up Minecraft servers and design websites." />
+  <!-- Waving hand adapted from Twemoji, copyright Twitter, Inc. and contributors, CC BY 4.0.
+       https://github.com/twitter/twemoji · https://creativecommons.org/licenses/by/4.0/ -->
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/typing-wave-still.png">
+    <img src="./assets/typing-wave.png" width="620" alt="Hey, I'm Lan. I set up Minecraft servers and design websites.">
+  </picture>
 
   <p>
     <a href="https://lan-tw.site/">
