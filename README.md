@@ -49,6 +49,6 @@ I'm a student in Taiwan. I've set up and configured many Minecraft servers, and 
 ### GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Ten1613&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="Ten1613 GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Ten1613&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="Ten1613 GitHub Streak" />
+  <img height="160" src="https://github-readme-stats-fast.vercel.app/api?username=Ten1613&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="Ten1613 GitHub Stats" />
+  <img height="160" src="https://streak-stats.demolab.com?user=Ten1613&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="Ten1613 GitHub Streak" />
 </div>
