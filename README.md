@@ -3,11 +3,11 @@ Snowfall study inspired by https://baked.design/lab/snowfall/ . -->
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/christmas-balanced-still.png">
-    <img src="./assets/christmas-balanced.png" alt="hello，右側是帶金色星星的覆雪聖誕樹">
+    <img src="./assets/christmas-balanced.png" width="680" alt="hello beside a snow-covered Christmas tree with a gold star">
   </picture>
 </p>
 
-<h2 align="center">學過與接觸過的技術</h2>
+<h2 align="center">Technologies I've Explored</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%2B%2B-215787?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" alt="C++">
