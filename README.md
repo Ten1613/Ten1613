@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Hi%2C%20I%27m%20Lan%20%28Ten1613%29;I%20set%20up%20Minecraft%20servers;I%20design%20websites" alt="Hi, I&#39;m Lan (Ten1613). I set up Minecraft servers and design websites." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Hey%2C%20I%27m%20Lan%20%F0%9F%91%8B;I%20set%20up%20Minecraft%20servers;I%20design%20websites" alt="Hey, I&#39;m Lan. I set up Minecraft servers and design websites." />
 
   <p>
     <a href="https://lan-tw.site/">
