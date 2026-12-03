@@ -3,7 +3,7 @@ Snowfall study inspired by https://baked.design/lab/snowfall/ . -->
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/christmas-balanced-still.png">
-    <img src="./assets/christmas-balanced.png" width="680" alt="hello beside a snow-covered Christmas tree with a gold star">
+    <img src="./assets/christmas-balanced.png" width="580" alt="hello beside a snow-covered Christmas tree with a gold star">
   </picture>
 </p>
 
