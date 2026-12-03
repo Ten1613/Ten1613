@@ -24,7 +24,7 @@ I'm a student in Taiwan. I've set up and configured many Minecraft servers, and 
 
 ---
 
-### Technologies I've Explored
+### Tech Stack
 
 <div align="center">
 
