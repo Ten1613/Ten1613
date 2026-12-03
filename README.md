@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Lan+(Ten1613);Full-Stack+%26+Game+Plugin+Developer;Electronics+%26+IoT+Hardware+Tinkerer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Hi%2C%20I%27m%20Lan%20%28Ten1613%29;I%20set%20up%20Minecraft%20servers;I%20design%20websites" alt="Hi, I&#39;m Lan (Ten1613). I set up Minecraft servers and design websites." />
 
   <p>
     <a href="https://lan-tw.site/">
