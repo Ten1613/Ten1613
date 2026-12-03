@@ -1,25 +1,51 @@
-<!-- Tree: public-domain Pearson Scott Foresman spruce, adapted from https://openclipart.org/detail/175563/spruce .
-Snowfall study inspired by https://baked.design/lab/snowfall/ . -->
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/christmas-balanced-still.png">
-    <img src="./assets/christmas-balanced.png" width="580" alt="hello beside a snow-covered Christmas tree with a gold star">
-  </picture>
-</p>
+<div align="center">
 
-<h2 align="center">Technologies I've Explored</h2>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Lan+(Ten1613);Full-Stack+%26+Game+Plugin+Developer;Electronics+%26+IoT+Hardware+Tinkerer" alt="Typing SVG" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-215787?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Java-9D3E41?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Python-32658A?style=flat-square&amp;logo=python&amp;logoColor=FFE38B" alt="Python">
-  <br>
-  <img src="https://img.shields.io/badge/HTML-B83B23?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS-5A3C8E?style=flat-square&amp;logo=css&amp;logoColor=white" alt="CSS">
-  <img src="https://img.shields.io/badge/JavaScript-ECD153?style=flat-square&amp;logo=javascript&amp;logoColor=211C13" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-283E50?style=flat-square&amp;logo=react&amp;logoColor=77DDF7" alt="React">
-  <br>
-  <img src="https://img.shields.io/badge/discord.js-4659BD?style=flat-square&amp;logo=discorddotjs&amp;logoColor=white" alt="discord.js">
-  <img src="https://img.shields.io/badge/MySQL-0C5B6C?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/Git-AA3B2A?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git">
-</p>
+  <p>
+    <a href="https://lan8006.lol">
+      <img src="https://img.shields.io/badge/Website-lan8006.lol-0D1117?style=for-the-badge&logo=google-chrome&logoColor=38BDF8" alt="Website" />
+    </a>
+    <img src="https://img.shields.io/badge/Location-Taichung%2C%20Taiwan-0D1117?style=for-the-badge&logo=pinboard&logoColor=38BDF8" alt="Location" />
+  </p>
+
+</div>
+
+---
+
+### About Me
+
+- **Focus:** 全端網頁應用、Minecraft 伺服器端外掛架構、嵌入式硬體與 2.4GHz RF 橋接實驗
+- **Background:** 台中電機電子群／資訊科學生，習慣從底層硬體訊號一路玩到上層應用系統
+- **Currently Exploring:** Web 資安攻防機制、本地端 AI 推論與自動化工具開發
+
+---
+
+### Tech Stack
+
+<div align="center">
+
+  **Languages**
+  <br/>
+  <img src="https://skillicons.dev/icons?i=java,js,ts,py,cpp,cs" alt="Languages" />
+  <br/><br/>
+
+  **Web & Database**
+  <br/>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mysql,tailwind" alt="Web and Database" />
+  <br/><br/>
+
+  **Systems, Embedded & Tools**
+  <br/>
+  <img src="https://skillicons.dev/icons?i=linux,git,cloudflare,arduino,vscode" alt="Tools" />
+
+</div>
+
+---
+
+### GitHub Analytics
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ten1613&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="Ten1613 GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Ten1613&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="Ten1613 GitHub Streak" />
+</div>
